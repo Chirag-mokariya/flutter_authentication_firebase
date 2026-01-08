@@ -1,16 +1,51 @@
-# login_reg_firebase
+# 🔐 Flutter Firebase Authentication App
 
-A new Flutter project.
+A Flutter application that demonstrates **Firebase Authentication** with:
+- User Registration
+- User Login
+- Logout functionality
+- Form validation
+- Loading indicators
+- Error handling
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+- 📧 Email & Password Authentication
+- 📝 User Registration
+- 🔑 User Login
+- 🚪 Logout
+- ✅ Form Validation
+- 🔄 Circular Progress Indicator during API calls
+- ❌ Firebase Error Handling (Invalid email, user already exists, wrong password)
+- 🔒 Secure authentication flow
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tech Stack
+
+- **Flutter**
+- **Firebase Authentication**
+- **Dart**
+- **Material UI**
+
+---
+
+## 📱 Screens Included
+
+- Login Screen  
+- Registration Screen  
+- Home Screen  
+- Logout Functionality  
+
+---
+
+## 🔥 Firebase Authentication Used
+
+- `createUserWithEmailAndPassword`
+- `signInWithEmailAndPassword`
+- `signOut`
+- `FirebaseAuthException` error handling
+
+
